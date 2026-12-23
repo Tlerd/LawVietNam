@@ -1,0 +1,6 @@
+pyarrow
+beautifulsoup4
+pymupdf
+tesserocr
+pillow
+pytest
